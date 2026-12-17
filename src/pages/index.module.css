@@ -8,6 +8,15 @@
   text-align: center;
   position: relative;
   overflow: hidden;
+  background: linear-gradient(var(--banner-bg) 0%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-left: clamp(1rem, 5vw, 10rem);
+  padding-right: clamp(1rem, 5vw, 6rem);
+  /* max-width: 1180px; */
+  /* margin: auto; */
 }
 
 @media screen and (max-width: 966px) {

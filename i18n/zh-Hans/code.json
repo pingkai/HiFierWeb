@@ -253,5 +253,8 @@
   },
   "homepage.meta.description": {
     "message": "HiFier 官方主页：面向发烧友的跨平台无损音乐播放器，支持 USB DAC 硬件独占、DoP 源码输出、DSD/SACD ISO、CUE 分轨、AutoEq 耳机校准及 NAS/网盘串流。"
+  },
+  "download.store.name.apple":{
+    "message": "苹果商店"
   }
 }

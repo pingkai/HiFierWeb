@@ -1,0 +1,39 @@
+:root {
+  --section-bg: #fdfbf8;
+  --shadow-color: #00000014;
+}
+html[data-theme='dark'] {
+  --section-bg: #252423;
+  --shadow-color: #ffffff1a;
+}
+
+.sectionContainer {
+  display: flex;
+  padding: 4rem 0;
+  justify-content: center;
+}
+.sectionContentContainer {
+  width: 100%;
+  max-width: 1024px;
+}
+.featureCardRow {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+  border-radius: 2rem;
+  padding: 2rem;
+  background-color: var(--ifm-background-color);
+  box-shadow: 0 0 40px 0 var(--shadow-color);
+}
+.featuresContainer {
+  display: block;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+}
+.titleMultiline {
+  white-space: pre-line; /* 保留 \n 换行，同时合并多余空格 */
+}

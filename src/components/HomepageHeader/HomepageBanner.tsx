@@ -5,15 +5,15 @@ import { DowloadButtonProps, downloadButtons, features, sourceIncon } from './da
 
 const HeaderTitle = () => {
   return (
-    <div className="container">
+    <div>
       <h1
         className="hero__title"
-        style={{
-          color: '#313131',
-          fontSize: 'clamp(2rem, 4.5vw, 3.5rem)',
-          fontWeight: 900,
-          lineHeight: 1.2,
-        }}
+        // style={{
+        //   color: '#313131',
+        //   fontSize: 'clamp(2rem, 4.5vw, 3.5rem)',
+        //   fontWeight: 900,
+        //   lineHeight: 1.2,
+        // }}
       >
         HiFier
         <br />
@@ -21,11 +21,11 @@ const HeaderTitle = () => {
       </h1>
       <p
         className="hero__subtitle"
-        style={{
-          color: '#313131',
-          fontSize: 'clamp(1rem, 2vw, 1.5rem)',
-          lineHeight: 1.5,
-        }}
+        // style={{
+        //   color: '#313131',
+        //   fontSize: 'clamp(1rem, 2vw, 1.5rem)',
+        //   lineHeight: 1.5,
+        // }}
       >
         <Translate id="homepage.hero.subtitle">
           USB DAC exclusive & DoP output, native DSD / SACD ISO / CUE playback, and built-in AutoEq.
@@ -64,7 +64,7 @@ const Feature = ({ name }: { name: string }) => {
 
 export default function HomepageHeader(): React.JSX.Element {
   return (
-    <header className={clsx('hero hero--primary', styles.heroBanner)}>
+    <header className={styles.heroBanner}>
       <HeaderTitle />
       <div className={styles.buttonsRow}>
         {downloadButtons.map((button: DowloadButtonProps) => (

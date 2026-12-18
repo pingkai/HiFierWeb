@@ -1,8 +1,8 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import { translate } from '@docusaurus/Translate';
-import HomepageFeatures from '../components/HomepageFeatures';
 import HomepageHeader from '../components/HomepageHeader/HomepageBanner';
+import { HomepageFeatures } from '../components/HomePageFeatureSections/HomePageFeatureSections';
 
 export default function Home(): React.JSX.Element {
   return (

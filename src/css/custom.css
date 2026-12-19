@@ -25,3 +25,8 @@ html[data-theme='dark'] {
 html[data-theme='dark'] .docusaurus-highlight-code-line {
   background-color: rgba(0, 0, 0, 0.3);
 }
+/* set the rem size  */
+html {
+  /* 窄屏最小 14px，中间随视口平滑变化，宽屏最大 16px */
+  font-size: clamp(14px, 0.8vw + 10px, 16px);
+}

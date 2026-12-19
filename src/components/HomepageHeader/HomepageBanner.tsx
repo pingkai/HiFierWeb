@@ -6,27 +6,16 @@ import { DowloadButtonProps, downloadButtons, features, sourceIncon } from './da
 const HeaderTitle = () => {
   return (
     <div>
-      <h1
-        className="hero__title"
-        // style={{
-        //   color: '#313131',
-        //   fontSize: 'clamp(2rem, 4.5vw, 3.5rem)',
-        //   fontWeight: 900,
-        //   lineHeight: 1.2,
-        // }}
+      <div
+        style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', columnGap: '1em' }}
       >
-        HiFier
-        <br />
-        <Translate id="homepage.hero.tagline">Hi-Res Music Player</Translate>
-      </h1>
-      <p
-        className="hero__subtitle"
-        // style={{
-        //   color: '#313131',
-        //   fontSize: 'clamp(1rem, 2vw, 1.5rem)',
-        //   lineHeight: 1.5,
-        // }}
-      >
+        <h1 className="hero__title">{'HiFier '}</h1>
+        <h1 className="hero__title">
+          <Translate id="homepage.hero.tagline">HiFi Music Player</Translate>
+        </h1>
+      </div>
+
+      <p className="hero__subtitle">
         <Translate id="homepage.hero.subtitle">
           USB DAC exclusive & DoP output, native DSD / SACD ISO / CUE playback, and built-in AutoEq.
         </Translate>
@@ -37,7 +26,7 @@ const HeaderTitle = () => {
 
 const DowloadButton = ({ link, img, title }: DowloadButtonProps) => {
   return (
-    <div className={styles.buttonsContainer}>
+    <div className={styles.buttonContainer}>
       <a href={link} target="_blank" rel="noopener noreferrer">
         <div className={styles.buttons}>
           <img src={img} className={styles.buttonImgs} />
@@ -66,7 +55,7 @@ export default function HomepageHeader(): React.JSX.Element {
   return (
     <header className={styles.heroBanner}>
       <HeaderTitle />
-      <div className={styles.buttonsRow}>
+      <div className={clsx(styles.buttonsRow, styles.downloadButtonsContainer)}>
         {downloadButtons.map((button: DowloadButtonProps) => (
           <DowloadButton key={button.link} {...button} />
         ))}

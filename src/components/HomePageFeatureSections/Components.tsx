@@ -1,6 +1,7 @@
 import { PropsWithChildren, ReactNode } from 'react';
 import styles from './HomePageFeatureSections.module.css';
 import { translate } from '@docusaurus/Translate';
+import clsx from 'clsx';
 
 type FeatureSectionProps = PropsWithChildren<{
   background: boolean;
@@ -16,33 +17,17 @@ export const FeatureSection = ({ background, children }: FeatureSectionProps) =>
   );
 };
 type FeatureCardRowProps = {
-  picFirst?: boolean;
-  pic?: ReactNode;
-  content?: ReactNode;
+  first?: ReactNode;
+  second?: ReactNode;
+  withFormat?: boolean;
 };
-export const FeatureCardsRow = ({ picFirst, pic, content }: FeatureCardRowProps) => {
+export const FeatureCardsRow = ({ first, second, withFormat = true }: FeatureCardRowProps) => {
   return (
     <div
-      className={styles.featureCardRow}
-      style={{
-        flexDirection: picFirst ? 'row' : 'row-reverse',
-      }}
+      className={clsx(styles.featureCardRow, withFormat ? styles.featureCardRowFormat : undefined)}
     >
-      <div style={{ flex: 1 }}>{pic}</div>
-      <div style={{ flex: 1 }}>{content}</div>
-    </div>
-  );
-};
-export const FeatureCardsBlock = ({ picFirst, pic, content }: FeatureCardRowProps) => {
-  return (
-    <div
-      className={styles.featureCardRow}
-      style={{
-        flexDirection: picFirst ? 'column' : 'column-reverse',
-      }}
-    >
-      {pic}
-      {content}
+      <div style={{ flex: 1 }}>{first}</div>
+      <div style={{ flex: 1 }}>{second}</div>
     </div>
   );
 };

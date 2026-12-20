@@ -55,7 +55,10 @@ export default function HomepageHeader(): React.JSX.Element {
   return (
     <header className={styles.heroBanner}>
       <HeaderTitle />
-      <div className={clsx(styles.buttonsRow, styles.downloadButtonsContainer)}>
+      <div
+        className={clsx(styles.buttonsRow, styles.downloadButtonsContainer)}
+        style={{ flexWrap: 'nowrap' }}
+      >
         {downloadButtons.map((button: DowloadButtonProps) => (
           <DowloadButton key={button.link} {...button} />
         ))}

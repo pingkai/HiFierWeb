@@ -2,23 +2,90 @@ import clsx from 'clsx';
 import { FeatureSection, TextTitleComponent } from './Components';
 import { translate } from '@docusaurus/Translate';
 import styles from './HomePageFeatureSections.module.css';
+import { useEffect, useRef, useState } from 'react';
 
 interface CellProps {
   image: string;
+  rawImag?: boolean;
   title: string;
   subtitle: string;
+  flex?: number;
 }
 
-const Cell = ({ image, title, subtitle }: CellProps) => {
-  return (
-    <div style={{ flex: 1, alignItems: 'center' }}>
-      <div style={{ display: 'flex', justifyContent: 'center' }}>
+const Cell = ({ image, title, subtitle, rawImag = false, flex = 1 }: CellProps) => {
+  if (rawImag) {
+    return (
+      <div
+        style={{
+          flex,
+          minWidth: 0,
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+        }}
+      >
         <img
           src={image}
           style={{
-            maxWidth: '100%',
-            height: 'auto',
             display: 'block',
+            width: '100%',
+            flex: 1,
+            minHeight: 0,
+            height: '100%',
+            objectFit: 'cover',
+            objectPosition: 'left center',
+            clipPath: 'inset(0 5% 0 0)', // 裁掉原图右侧错位边，按实际像素/百分比微调
+          }}
+        />
+        <TextTitleComponent title={title} subtitle={subtitle} />
+      </div>
+    );
+  }
+
+  return (
+    <div
+      style={{
+        flex,
+        minWidth: 0,
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+      }}
+    >
+      <div
+        style={{
+          position: 'relative',
+          width: '100%',
+          boxSizing: 'border-box',
+          padding: '2.5%',
+          borderRadius: '15% / 7%',
+          backgroundColor: '#353032',
+          boxShadow: '0 10px 50px 0 rgba(0, 0, 0, 0.25), inset 0 1px 0 0 rgba(255, 255, 255, 0.25)',
+          overflow: 'hidden',
+        }}
+      >
+        <img
+          src={image}
+          style={{
+            position: 'relative',
+            zIndex: 1,
+            display: 'block',
+            width: '100%',
+            height: 'auto',
+            borderRadius: '12.5% / 5.8%',
+          }}
+        />
+        {/* 壳体上的 Radial Gradient 叠加层（对齐截图里的 #000000 径向渐变思路） */}
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            zIndex: 2,
+            pointerEvents: 'none',
+            borderRadius: 'inherit',
+            background:
+              'radial-gradient(circle at 22% 18%, rgba(0, 0, 0, 0.01) 0%, rgba(0, 0, 0, 0.55) 100%)',
+            mixBlendMode: 'multiply',
           }}
         />
       </div>
@@ -40,7 +107,7 @@ const SoundSight = () => {
       }),
     },
     {
-      image: '/img/AlivewiththeBeat.png',
+      image: 'https://files.seeusercontent.com/2026/12/20/0Lbr/output.webp',
       title: translate({
         id: 'home.features.sight.title.2',
         message: 'Alive with the Beat',
@@ -51,7 +118,7 @@ const SoundSight = () => {
       }),
     },
     {
-      image: '/img/BorderlessArtwork.png',
+      image: '/img/Theme.png',
       title: translate({
         id: 'home.features.sight.title.3',
         message: 'Custom Themes',
@@ -61,6 +128,8 @@ const SoundSight = () => {
         message:
           'Vibrant color themes and album artwork backgrounds for an immersive music experience.',
       }),
+      rawImag: true,
+      flex: 1.185,
     },
   ];
   return (

@@ -1,4 +1,4 @@
-import { PropsWithChildren, ReactNode } from 'react';
+import { PropsWithChildren, ReactElement, ReactNode } from 'react';
 import styles from './HomePageFeatureSections.module.css';
 import { translate } from '@docusaurus/Translate';
 import clsx from 'clsx';
@@ -21,13 +21,27 @@ type FeatureCardRowProps = {
   second?: ReactNode;
   withFormat?: boolean;
 };
-export const FeatureCardsRow = ({ first, second, withFormat = true }: FeatureCardRowProps) => {
+export const FeatureCardRow = ({ first, second, withFormat = true }: FeatureCardRowProps) => {
   return (
     <div
       className={clsx(styles.featureCardRow, withFormat ? styles.featureCardRowFormat : undefined)}
     >
       <div style={{ flex: 1 }}>{first}</div>
       <div style={{ flex: 1 }}>{second}</div>
+    </div>
+  );
+};
+
+interface FeatureCardsRowProps {
+  first?: ReactElement<FeatureCardRowProps>;
+  second?: ReactElement<FeatureCardRowProps>;
+}
+
+export const FeatureCardsRow = ({ first, second }: FeatureCardsRowProps) => {
+  return (
+    <div className={styles.featureCardsRow}>
+      <div style={{ flex: 1, overflowWrap: 'anywhere' }}>{first}</div>
+      <div style={{ flex: 1, overflowWrap: 'anywhere' }}>{second}</div>
     </div>
   );
 };
@@ -40,11 +54,15 @@ export const TextContentComponent = ({
   title,
   content,
   subtitle,
+  h = 3,
 }: {
   title: string;
   subtitle?: string;
   content?: string;
+  h?: 1 | 2 | 3 | 4 | 5 | 6;
 }) => {
+  const HeadingTag = `h${h}` as 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
+
   return (
     <div
       style={{
@@ -53,7 +71,7 @@ export const TextContentComponent = ({
         justifyContent: 'center',
       }}
     >
-      <h3 className={styles.titleMultiline}>{title}</h3>
+      <HeadingTag className={styles.titleMultiline}>{title}</HeadingTag>
       {subtitle !== undefined && <p>{subtitle}</p>}
       {content !== undefined && (
         <ul>
@@ -63,12 +81,21 @@ export const TextContentComponent = ({
         </ul>
       )}
 
-      <a href={''}>{translate({ id: 'text.learnmore', message: 'Learn more' })}</a>
+      <a href="">{translate({ id: 'text.learnmore', message: 'Learn more' })}</a>
     </div>
   );
 };
 
-export const TextTitleComponent = ({ title, subtitle }: { title: string; subtitle: string }) => {
+export const TextTitleComponent = ({
+  title,
+  subtitle,
+  h = 2,
+}: {
+  title: string;
+  subtitle: string;
+  h?: 1 | 2 | 3 | 4 | 5 | 6;
+}) => {
+  const HeadingTag = `h${h}` as 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
   return (
     <div
       style={{
@@ -84,9 +111,9 @@ export const TextTitleComponent = ({ title, subtitle }: { title: string; subtitl
           maxWidth: '640px',
         }}
       >
-        <h2 className={styles.titleMultiline} style={{ textAlign: 'center' }}>
+        <HeadingTag className={styles.titleMultiline} style={{ textAlign: 'center' }}>
           {title}
-        </h2>
+        </HeadingTag>
         <p style={{ textAlign: 'center' }}>{subtitle}</p>
       </div>
     </div>

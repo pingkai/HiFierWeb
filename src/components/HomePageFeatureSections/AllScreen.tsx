@@ -5,11 +5,12 @@ const AllScreen = () => {
   return (
     <FeatureSection background={false}>
       <div className={styles.featureCardRow} style={{ boxShadow: 'unset' }}>
-        <div style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
+        <div style={{ flex: 2, justifyContent: 'center', alignItems: 'center' }}>
           <img
             src={'/img/allScreens.png'}
             style={{
-              maxWidth: '100%',
+              width: '100%',
+              maxWidth: '738px',
               height: 'auto',
               display: 'block',
             }}
@@ -17,13 +18,15 @@ const AllScreen = () => {
         </div>
         <div style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
           <TextContentComponent
+            h={1}
             title={translate({
               id: 'home.features.multiplatform.title',
               message: 'Every Screen & Scene.\nOne Experience.',
             })}
             content={translate({
               id: 'home.features.multiplatform.list',
-              message: 'iOS & Android\nMobile & Tablet & Mac & In-Car\nMusic & Video',
+              message:
+                'iOS & Android\nMobile & Tablet & Mac & CarPlay & Android head unit\nMusic & Video',
             })}
           />
         </div>

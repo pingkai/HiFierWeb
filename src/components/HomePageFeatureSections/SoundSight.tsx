@@ -134,6 +134,7 @@ const SoundSight = () => {
         }}
       >
         <TextTitleComponent
+          h={1}
           title={translate({
             id: 'home.features.sight.title',
             message: 'Sound Meets Sight',

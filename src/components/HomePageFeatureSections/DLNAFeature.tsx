@@ -1,4 +1,4 @@
-import { FeatureCardsRow, FeatureSection, TextContentComponent } from './Components';
+import { FeatureCardRow, FeatureSection, TextContentComponent } from './Components';
 import styles from './HomePageFeatureSections.module.css';
 import { translate } from '@docusaurus/Translate';
 
@@ -8,9 +8,10 @@ const DLNAFeature = () => {
   };
   return (
     <FeatureSection background={true}>
-      <FeatureCardsRow
+      <FeatureCardRow
         first={
           <TextContentComponent
+            h={1}
             title={translate({
               id: 'home.features.dlna.title',
               message: 'Two-Way DLNA Casting',

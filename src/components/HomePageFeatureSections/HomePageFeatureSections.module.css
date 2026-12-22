@@ -26,6 +26,12 @@ html[data-theme='dark'] {
   border-radius: 2rem;
   padding: 2rem;
 }
+.featureCardsRow {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
 .featureCardRowFormat {
   background-color: var(--ifm-background-color);
   box-shadow: 0 0 40px 0 var(--shadow-color);
@@ -55,6 +61,10 @@ html[data-theme='dark'] {
     padding: 4rem 1rem;
   }
   .soundSightPicContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+  .featureCardsRow {
     flex-direction: column;
     align-items: center;
   }

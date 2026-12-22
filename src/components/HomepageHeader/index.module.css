@@ -1,6 +1,4 @@
 :root {
-  --button-bg-start: #a0642e;
-  --button-bg-end: #b57f48;
   --button-text: #ffffff;
   --icon-bg: #000000;
   --banner-bg: #faf3eb;
@@ -47,7 +45,7 @@ html[data-theme='dark'] {
   flex-direction: row;
   flex-wrap: nowrap;
   justify-content: center;
-  background: linear-gradient(to right, var(--button-bg-start) 0%, var(--button-bg-end) 100%);
+  background-color: #c2853c;
 }
 .buttons p {
   margin: 0;

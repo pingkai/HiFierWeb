@@ -14,7 +14,7 @@ export const sourceIncon = [
   '/img/cloudDrive/OneDrive.svg',
   '/img/cloudDrive/Pan115.svg',
   '/img/cloudDrive/pCloud.svg',
-  '/img/cloudDrive/quark.svg',
+  // '/img/cloudDrive/quark.svg',
   '/img/cloudDrive/Navidrome.svg',
   '/img/cloudDrive/Emby.svg',
   '/img/cloudDrive/feiniuMusic.svg',
@@ -24,36 +24,41 @@ export const sourceIncon = [
 ];
 export const features = [
   translate({
+    id: 'header.features.bitPerfect.name',
+    message: 'Bit perfect',
+  }),
+  translate({
+    id: 'header.features.dlna.name',
+    message: 'DLNA',
+  }),
+
+  translate({
+    id: 'header.features.dsd.name',
+    message: 'DSD',
+  }),
+  translate({
+    id: 'header.features.usbexclusive.name',
+    message: 'USB Exclusive Mode',
+  }),
+  translate({
+    id: 'header.features.autoEq.name',
+    message: 'AutoEq',
+  }),
+  translate({
+    id: 'header.features.musicboost.name',
+    message: 'Music Boost',
+  }),
+  translate({
     id: 'header.features.carplay.name',
     message: 'CarPlay',
   }),
   translate({
-    id: 'header.features.carplay.dlna',
-    message: 'DLNA',
-  }),
-  translate({
-    id: 'header.features.carplay.dop',
-    message: 'DoP',
-  }),
-  translate({
-    id: 'header.features.carplay.videoPlayback',
-    message: 'Video Playback',
-  }),
-  translate({
-    id: 'header.features.carplay.offlinePlayback',
+    id: 'header.features.offlinePlayback.name',
     message: 'Offline Playback',
   }),
   translate({
-    id: 'header.features.carplay.autoEq',
-    message: 'autoEq',
-  }),
-  translate({
-    id: 'header.features.carplay.bitPerfect',
-    message: 'Bit perfect',
-  }),
-  translate({
-    id: 'header.features.carplay.usbdac',
-    message: 'USB-DAC',
+    id: 'header.features.videoPlayback.name',
+    message: 'Video Playback',
   }),
 ];
 

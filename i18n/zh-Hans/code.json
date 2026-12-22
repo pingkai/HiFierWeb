@@ -234,7 +234,7 @@
     "message": "专业高解析度音乐播放器"
   },
   "homepage.hero.subtitle": {
-    "message": "支持 USB DAC 硬件独占与 DoP 源码输出，兼容 DSD、SACD ISO、CUE 分轨及 AutoEq 耳机校准。"
+    "message": "呈现最好声音，交付最好体验"
   },
   "homepage.badge.appStore.alt": {
     "message": "在 App Store 下载 HiFier"
@@ -257,4 +257,6 @@
   "download.store.name.apple":{
     "message": "苹果商店"
   }
+
+
 }

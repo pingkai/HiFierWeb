@@ -234,7 +234,7 @@
     "message": "专业高解析度音乐播放器"
   },
   "homepage.hero.subtitle": {
-    "message": "呈现最好声音，交付最好体验"
+    "message": "呈现最好声音•交付最好体验"
   },
   "homepage.badge.appStore.alt": {
     "message": "在 App Store 下载 HiFier"
@@ -254,9 +254,136 @@
   "homepage.meta.description": {
     "message": "HiFier 官方主页：面向发烧友的跨平台无损音乐播放器，支持 USB DAC 硬件独占、DoP 源码输出、DSD/SACD ISO、CUE 分轨、AutoEq 耳机校准及 NAS/网盘串流。"
   },
+  "cloudDrive.alipan.name" :{
+    "message": "阿里云盘"
+  },
+  "cloudDrive.baidupan.name" :{
+    "message": "百度网盘"
+  },
+  "cloudDrive.guangyapan.name" :{
+    "message": "光鸭云盘"
+  },
+  "cloudDrive.pan115.name" :{
+    "message": "115网盘"
+  },
+  "cloudDrive.feiniuMusic.name":{
+    "message": "飞牛音乐"
+  },
   "download.store.name.apple":{
     "message": "苹果商店"
-  }
-
-
+  },
+  "header.features.bitPerfect.name":{
+    "message": "完美比特流"
+  },
+  "header.features.usbexclusive.name":{
+    "message": "USB独占"
+  },
+  "header.features.autoEq.name":{
+    "message":"自动均衡器"
+  },
+ "header.features.musicboost.name":{
+    "message": "音乐增强"
+ },
+ "header.features.offlinePlayback.name":{
+    "message": "离线播放"
+ },
+ "header.features.videoPlayback.name":{
+    "message": "视频播放"
+ },
+ "home.features.multiplatform.title" :{
+  "message": "多屏，多场景，统一的体验"
+ },
+ "home.features.multiplatform.list" : {
+  "message": "苹果 & 安卓\n手机，平板，Mac，车机\n音乐和视频"
+ },
+ "home.features.audioquality.title" :{
+    "message": "音质第一，完美比特流"
+ },
+ "home.features.audioquality.subtitle" :{
+    "message": "无非必要处理，只在硬件需要时做转换。"
+ },
+ "home.features.sight.title" :{
+   "message": "声音和视觉的融合"
+ },
+ "home.features.sight.title.1" :{
+   "message": "沉浸式艺术封面"
+ },
+ "home.features.sight.subtitle.1" :{
+  "message": "艺术与音频完美融合——第一眼就引人入胜。"
+ },
+ "home.features.sight.title.2" :{
+  "message": "节奏活力四射"
+ },
+ "home.features.sight.subtitle" :{
+    "message": "从无边框的艺术封面和现场视觉效果到定制的环境主题，每首曲目都拥有其独特的氛围。"
+ },
+ "home.features.sight.subtitle.2" :{
+   "message": "实时音乐可视化，随着每个节拍点亮背景。"
+ },
+ "home.features.sight.title.3" :{
+  "message": "个性化主题"
+ },
+ "home.features.sight.subtitle.3": {
+  "message": "鲜艳的色彩主题和专辑封面背景，带来沉浸式的音乐体验。"
+ },
+ "home.features.dlna.title": {
+   "message": "DLNA双向串流"
+ },
+ "home.features.dlna.list" :{
+  "message": "可同时作为双向投射的控制端和播放端。 \n设备音量控制\n串流HiFier中的所有文件。\n串流播放列表。\n支持音频和视频。\n支持串流SACD ISO和NRG CDDA镜像格式。"
+ },
+ "home.features.playercore.title" :{
+    "message": "生产力工具级播放内核"
+ },
+ "home.features.playercore.subtitle" :{
+   "message": "全能 • 跨平台 • 5千万+ 用户 • 10+ 年打磨 • 移动网络优化"
+ },
+ "home.features.usbaudio.title" :{
+   "message": "USB 独占模式 & DoP"
+ },
+ "home.features.usbaudio.subtitle":{
+   "message": "跨平台实现直接和DAC直接交互，实现真正完美比特流。"
+ },
+ "home.features.usbaudio.list" :{
+   "message": "iOS: 输出完美比特的PCM或DoP(DSD over PCM)到外接USB解码器.\n安卓(USB 独占): 直接发送完美比特流PCM或者DSD到USB解码器，绕过安卓系统的重采样,混音, 和软件音量控制.\n独家功能: USB独占模式支持视频播放。"
+ },
+ "home.features.musicboost.title" :{
+  "message": "音乐增强"
+ },
+ "home.features.musicboost.list" :{
+   "message": "独家功能。\n扩展音乐的动态范围。\n保持人声风格不变。"
+ },
+ "home.features.autoeq.list":{
+   "message": "一键开启PEQ。\n在线服务, 随时更新。\n集成了 AutoEq 和 Squig.link，覆盖最新耳机型号。"
+ },
+ "home.features.playercore.audio.title" :{
+   "message": "增强音频播放功能"
+ },
+ "home.features.playercore.audio.list" :{
+   "message": "在设备支持时，保证支持完美比特流输出。\n最高支持 DSD1024文件的播放。\n从音乐文件中提取元数据信息和封面图片。\n全功能音频处理管道, 可以支持各种类型的音频处理器。\n支持在线播放SACD和NRG CDDA镜像。\n支持音量计。"
+ },
+ "home.features.playercore.caching.title" :{
+   "message": "智能播放缓存"
+ },
+ "home.features.playercore.caching.list" :{
+  "message": "智能分片缓存技术，边播边缓存—不需要下载整个文件。\n支持标准的HTTP缓存协议，并且为Windows文件共享协议扩展了缓存协议。\n针对媒体文件使用特定的缓存优化策略。"
+ },
+ "home.features.playercore.android.title" :{
+  "message": "安卓平台的优化"
+ },
+ "home.features.playercore.android.list" :{
+ "message": "USB独占渲染器。\n无缝切换输出设备。\n在不需要任何特殊权限的情况下，可以播放您手机里的所有文件。\n播放视频时依然支持音频完美比特输出。"
+ },
+ "home.features.playercore.ios.title" :{
+    "message": "iOS平台优化"
+ },
+ "home.features.playercore.ios.list" : {
+  "message" :"支持CarPlay。\n听歌识曲。\n通过iCloud无缝同步和保存数据。\n播放本地文件无需拷贝。\n快速导入文件到HiFier中。\n通过DoP输出DSD到USB解码器。"
+ },
+ "home.features.playercore.meta.title" : {
+  "message": "强大的元数据解析器"
+ },
+ "home.features.playercore.meta.list" : {
+   "message": "CUE 播放列表支持。\nLRC&封图片文件探测。\nM4B音频书章节支持。\n在线元数据匹配。\n逐字歌词支持。"
+ }
 }

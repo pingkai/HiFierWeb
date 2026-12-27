@@ -30,3 +30,13 @@ html {
   /* 窄屏最小 14px，中间随视口平滑变化，宽屏最大 16px */
   font-size: clamp(14px, 0.8vw + 10px, 16px);
 }
+
+/* .footer {
+  --ifm-footer-background-color: #1e293b;
+  --ifm-footer-color: #e2e8f0;
+  --ifm-footer-link-color: #94a3b8;
+  --ifm-footer-link-hover-color: #ffffff;
+}
+[data-theme='dark'] .footer {
+  --ifm-footer-background-color: #0f172a;
+} */

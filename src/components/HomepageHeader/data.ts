@@ -5,27 +5,75 @@ export interface DowloadButtonProps {
   title: string;
 }
 export const sourceIncon = [
-  '/img/cloudDrive/AliPanDrive.svg',
-  '/img/cloudDrive/BaiduPan.svg',
-  '/img/cloudDrive/BoxDrive.svg',
-  '/img/cloudDrive/Dropbox.svg',
-  '/img/cloudDrive/Google_Drive.svg',
-  '/img/cloudDrive/guangyapan.svg',
-  '/img/cloudDrive/OneDrive.svg',
-  '/img/cloudDrive/Pan115.svg',
-  '/img/cloudDrive/pCloud.svg',
-  // '/img/cloudDrive/quark.svg',
-  '/img/cloudDrive/Navidrome.svg',
-  '/img/cloudDrive/Emby.svg',
-  '/img/cloudDrive/feiniuMusic.svg',
-  '/img/cloudDrive/Jellyfin.svg',
-  '/img/cloudDrive/samba-server.svg',
-  '/img/cloudDrive/WebDav.svg',
+  {
+    img: '/img/cloudDrive/AliPanDrive.svg',
+    alt: translate({ id: 'cloudDrive.alipan.name', message: 'AliPan' }),
+  },
+  {
+    img: '/img/cloudDrive/BaiduPan.svg',
+    alt: translate({ id: 'cloudDrive.baidupan.name', message: 'Baidu Netdisk' }),
+  },
+  {
+    img: '/img/cloudDrive/BoxDrive.svg',
+    alt: translate({ id: 'cloudDrive.box.name', message: 'Box' }),
+  },
+  {
+    img: '/img/cloudDrive/Dropbox.svg',
+    alt: translate({ id: 'cloudDrive.dropbox.name', message: 'Dropbox' }),
+  },
+  {
+    img: '/img/cloudDrive/Google_Drive.svg',
+    alt: translate({ id: 'cloudDrive.googleDrive.name', message: 'Google Drive' }),
+  },
+  {
+    img: '/img/cloudDrive/guangyapan.svg',
+    alt: translate({ id: 'cloudDrive.guangyapan.name', message: 'Guangya Pan' }),
+  },
+  {
+    img: '/img/cloudDrive/OneDrive.svg',
+    alt: translate({ id: 'cloudDrive.onedrive.name', message: 'OneDrive' }),
+  },
+  {
+    img: '/img/cloudDrive/Pan115.svg',
+    alt: translate({ id: 'cloudDrive.pan115.name', message: '115 Cloud Drive' }),
+  },
+  {
+    img: '/img/cloudDrive/pCloud.svg',
+    alt: translate({ id: 'cloudDrive.pcloud.name', message: 'pCloud' }),
+  },
+  // {
+  //   img: '/img/cloudDrive/quark.svg',
+  //   alt: translate({ id: 'cloudDrive.quark.name', message: 'Quark Drive' }),
+  // },
+  {
+    img: '/img/cloudDrive/Navidrome.svg',
+    alt: translate({ id: 'cloudDrive.navidrome.name', message: 'Navidrome' }),
+  },
+  {
+    img: '/img/cloudDrive/Emby.svg',
+    alt: translate({ id: 'cloudDrive.emby.name', message: 'Emby' }),
+  },
+  {
+    img: '/img/cloudDrive/feiniuMusic.svg',
+    alt: translate({ id: 'cloudDrive.feiniuMusic.name', message: 'Feiniu Music' }),
+  },
+  {
+    img: '/img/cloudDrive/Jellyfin.svg',
+    alt: translate({ id: 'cloudDrive.jellyfin.name', message: 'Jellyfin' }),
+  },
+  {
+    img: '/img/cloudDrive/samba-server.svg',
+    alt: translate({ id: 'cloudDrive.samba.name', message: 'Samba (SMB)' }),
+  },
+  {
+    img: '/img/cloudDrive/WebDav.svg',
+    alt: translate({ id: 'cloudDrive.webdav.name', message: 'WebDAV' }),
+  },
 ];
 export const features = [
   translate({
     id: 'header.features.bitPerfect.name',
-    message: 'Bit perfect',
+    message: 'Bit-Perfect',
   }),
   translate({
     id: 'header.features.dlna.name',
@@ -76,6 +124,6 @@ export const downloadButtons: DowloadButtonProps[] = [
   {
     link: 'https://www.pgyer.com/hifier',
     img: '/img/androidApk.svg',
-    title: translate({ id: 'download.store.name.android', message: 'Android Apk' }),
+    title: translate({ id: 'download.store.name.android', message: 'Android APK' }),
   },
 ];

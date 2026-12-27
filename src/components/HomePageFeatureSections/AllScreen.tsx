@@ -1,13 +1,14 @@
 import { FeatureSection, TextContentComponent } from './Components';
 import { translate } from '@docusaurus/Translate';
 import styles from './HomePageFeatureSections.module.css';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 const AllScreen = () => {
   return (
     <FeatureSection background={false}>
       <div className={styles.featureCardRow} style={{ boxShadow: 'unset' }}>
         <div style={{ flex: 2, justifyContent: 'center', alignItems: 'center' }}>
           <img
-            src={'/img/allScreens.png'}
+            src={useBaseUrl('/img/allScreens.png')}
             style={{
               width: '100%',
               maxWidth: '738px',
@@ -26,7 +27,7 @@ const AllScreen = () => {
             content={translate({
               id: 'home.features.multiplatform.list',
               message:
-                'iOS & Android\nMobile & Tablet & Mac & CarPlay & Android head unit\nMusic & Video',
+                'iOS & Android\nMobile, Tablet, Mac, CarPlay & Android Head Units\nMusic & Video',
             })}
           />
         </div>

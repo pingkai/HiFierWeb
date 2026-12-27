@@ -7,6 +7,7 @@ import {
 } from './Components';
 import styles from './HomePageFeatureSections.module.css';
 import { translate } from '@docusaurus/Translate';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const AudioQualityFeature = () => {
   const Title = () => {
@@ -30,7 +31,7 @@ const AudioQualityFeature = () => {
       <FeatureCardRow
         second={
           <img
-            src={'/img/usb-dac.png'}
+            src={useBaseUrl('/img/usb-dac.png')}
             style={{
               maxWidth: '100%',
               height: 'auto',
@@ -42,7 +43,7 @@ const AudioQualityFeature = () => {
           <TextContentComponent
             title={translate({
               id: 'home.features.usbaudio.title',
-              message: 'USB Exlusive Mode & DoP',
+              message: 'USB Exclusive Mode & DoP',
             })}
             subtitle={translate({
               id: 'home.features.usbaudio.subtitle',
@@ -53,7 +54,7 @@ const AudioQualityFeature = () => {
             content={translate({
               id: 'home.features.usbaudio.list',
               message:
-                "iOS: Outputs Bit perfect PCM and DoP (DSD over PCM) to external USB DACs.\nAndroid (USB Exclusive): Communicates directly with your USB DAC to bypass Android's resampling, audio mixing, and software volume control—delivering bit-perfect PCM and DSD.",
+                "iOS: Outputs Bit perfect PCM and DoP (DSD over PCM) to external USB DACs.\nAndroid (USB Exclusive): Communicates directly with your USB DAC to bypass Android's resampling, audio mixing, and software volume control—delivering bit-perfect PCM and DSD.\n Exclusive feature: USB exclusive mode works with videos.",
             })}
           />
         }
@@ -66,7 +67,7 @@ const AudioQualityFeature = () => {
       <FeatureCardRow
         second={
           <img
-            src={'/img/autoEq.png'}
+            src={useBaseUrl('/img/autoEq.png')}
             style={{
               maxWidth: '100%',
               height: 'auto',
@@ -84,7 +85,7 @@ const AudioQualityFeature = () => {
             content={translate({
               id: 'home.features.autoeq.list',
               message:
-                'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+                'Turn on the PEQ with one touch\nOnline service, updated anytime.\nIntegrates AutoEq & Squig.link, covering the latest headphone models..',
             })}
           />
         }
@@ -97,7 +98,7 @@ const AudioQualityFeature = () => {
       <FeatureCardRow
         second={
           <img
-            src={'/img/music_boost.webp'}
+            src={useBaseUrl('/img/music_boost.webp')}
             style={{
               maxWidth: '100%',
               height: 'auto',
@@ -113,8 +114,9 @@ const AudioQualityFeature = () => {
               message: 'Music Boost',
             })}
             content={translate({
-              id: 'home.features.usbaudio.list',
-              message: 'xxxxxx\nxxxxxx\nxxxxxxx',
+              id: 'home.features.musicboost.list',
+              message:
+                'Exclusive feature.\nExtends the dynamic range of the music.\nKeeps the style of the vocals.',
             })}
           />
         }

@@ -1,11 +1,9 @@
 import { FeatureCardRow, FeatureSection, TextContentComponent } from './Components';
 import styles from './HomePageFeatureSections.module.css';
 import { translate } from '@docusaurus/Translate';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 const DLNAFeature = () => {
-  const Pic1 = () => {
-    return <div style={{ width: '150px', height: '300px', backgroundColor: 'green', flex: 1 }} />;
-  };
   return (
     <FeatureSection background={true}>
       <FeatureCardRow
@@ -19,11 +17,21 @@ const DLNAFeature = () => {
             content={translate({
               id: 'home.features.dlna.list',
               message:
-                'Works as both a sender and a receiver for two-way casting. \nSupports direct volume control.\nSupports DLNA casting for both audio and video.',
+                'Works as both controller and renderer for two-way casting. \nDevice volume control.\nCast any files in HiFier.\n Playlist casting.\nSupports audio and video.\nSupports casting SACD ISO and NRG CDDA formats.',
             })}
           />
         }
-        second={<Pic1 />}
+        second={
+          <img
+            src={useBaseUrl('/img/dlna.webp')}
+            style={{
+              maxWidth: '100%',
+              height: 'auto',
+              display: 'block',
+              borderRadius: '16px',
+            }}
+          />
+        }
         withFormat={false}
       />
     </FeatureSection>

@@ -3,6 +3,7 @@ import SoundSight from './SoundSight';
 import AllScreen from './AllScreen';
 import AudioQualityFeature from './AudioQuality';
 import DLNAFeature from './DLNAFeature';
+import PlayerCore from './PlayerCore';
 
 export const HomepageFeatures = () => {
   return (
@@ -11,6 +12,7 @@ export const HomepageFeatures = () => {
       <AudioQualityFeature />
       <SoundSight />
       <DLNAFeature />
+      <PlayerCore />
     </div>
   );
 };

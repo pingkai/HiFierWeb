@@ -26,8 +26,8 @@ export const FeatureCardRow = ({ first, second, withFormat = true }: FeatureCard
     <div
       className={clsx(styles.featureCardRow, withFormat ? styles.featureCardRowFormat : undefined)}
     >
-      <div style={{ flex: 1 }}>{first}</div>
-      <div style={{ flex: 1 }}>{second}</div>
+      {first !== undefined && <div style={{ flex: 1 }}>{first}</div>}
+      {second !== undefined && <div style={{ flex: 1 }}>{second}</div>}
     </div>
   );
 };
@@ -40,8 +40,9 @@ interface FeatureCardsRowProps {
 export const FeatureCardsRow = ({ first, second }: FeatureCardsRowProps) => {
   return (
     <div className={styles.featureCardsRow}>
-      <div style={{ flex: 1, overflowWrap: 'anywhere' }}>{first}</div>
-      <div style={{ flex: 1, overflowWrap: 'anywhere' }}>{second}</div>
+      {first !== undefined && <div style={{ flex: 1, overflowWrap: 'anywhere' }}>{first}</div>}
+
+      {second !== undefined && <div style={{ flex: 1, overflowWrap: 'anywhere' }}>{second}</div>}
     </div>
   );
 };

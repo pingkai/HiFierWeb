@@ -4,6 +4,7 @@ import { translate } from '@docusaurus/Translate';
 import styles from './HomePageFeatureSections.module.css';
 import { useCallback, useState } from 'react';
 import IPhoneMockupImage from './IPhoneMockupImage';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 interface RawImageProps {
   height: string;
@@ -66,9 +67,9 @@ const Cell = ({
       }}
     >
       {rawImag ? (
-        <RawImage image={image} height={targetHeight ? `${targetHeight}px` : 'auto'} />
+        <RawImage image={useBaseUrl(image)} height={targetHeight ? `${targetHeight}px` : 'auto'} />
       ) : (
-        <IPhoneMockupImage image={image} onHeightChange={onHeightChange} />
+        <IPhoneMockupImage image={useBaseUrl(image)} onHeightChange={onHeightChange} />
       )}
       <TextTitleComponent title={title} subtitle={subtitle} />
     </div>

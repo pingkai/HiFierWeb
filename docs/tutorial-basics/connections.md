@@ -16,7 +16,7 @@ The first time you open this page, it will automatically refresh the available s
 
 ## File Picker
 
-The File Picker allows you to select files outside the application and play them on the device through the system **File** app.
+The File Picker allows you to select files outside the application and play them on the device through the system **Files** app.
 
 :::tip hint
 
@@ -85,6 +85,19 @@ Used to add any form of connection to the App, currently supporting cloud drives
 ### Cloud Drives
 
 Adding a cloud drive uses the standard OAuth2 protocol. After obtaining authorization, the App can obtain a token to access your files, so the program does not know your authentication information. After you delete the connection, the corresponding token will be deleted (some cloud disks support active revocation). You can also manually revoke any authorized program in the dashboard of your corresponding cloud drive. After revocation, the authorized App will no longer be able to access your cloud drive.
+
+:::tip hint
+
+Due to Google Drive's developer policies, requesting full read access to a user's Drive requires undergoing a strict security assessment and annual re-verification, which demands significant time and cost. HiFier has not pursued this certification yet; as a result, it is limited to 500 test user slots. All slots are currently full, so new users can no longer log in.
+
+Google does offer a file picker alternative, but it does not support authorizing entire folders and provides a very poor UI experience on mobile devices. Therefore, HiFier has not enabled this option for now.
+
+If you are an Android user, you can grant HiFier access to your Google Drive—when mounted in the system—through the OS file picker. However, Google prohibits this approach on iOS.
+
+From a product perspective, Google Drive is not really designed for storing and streaming multimedia files over the network, and its pricing isn't well-suited for this use case either. We recommend switching to another cloud storage provider.
+
+:::
+
 
 ### Media Server and File Server
 
